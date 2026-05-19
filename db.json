@@ -1,0 +1,100 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "shree",
+      "email": "asdf@gmail.com",
+      "password": "asdf@123"
+    }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "title": "key notes",
+      "content": "The Concept: A keynote is the opening, primary presentation at a meeting, convention, or conference. It is typically delivered by an esteemed expert or industry leader. The Purpose: It sets the underlying theme, tone, and direction for the entire event.",
+      "favourite": true,
+      "pinned": true,
+      "archived": true,
+      "deleted": false,
+      "completed": false,
+      "createdAt": "16/5/2026, 7:59:59 am"
+    },
+    {
+      "id": 2,
+      "title": "Tailwind CSS",
+      "content": "Tailwind CSS is an open-source utility-first CSS framework designed for rapidly building custom user interfaces directly within HTML using utility classes.",
+      "favourite": true,
+      "pinned": true,
+      "archived": false,
+      "deleted": false,
+      "completed": true,
+      "createdAt": "16/5/2026, 8:00:48 am"
+    },
+    {
+      "id": 3,
+      "title": "React",
+      "content": "React is a free and open-source JavaScript library used for building interactive user interfaces and reusable UI components.",
+      "favourite": false,
+      "pinned": true,
+      "archived": false,
+      "deleted": false,
+      "completed": false,
+      "createdAt": "16/5/2026, 8:01:18 am"
+    },
+    {
+      "title": "notes organizer",
+      "content": "A notes organizer is a system or software designed to capture, structure, and store information. It helps individuals and teams manage ideas, track tasks, and build knowledge bases by categorizing data using folders, tags, and searchable links. These tools are essential for boosting productivity and recall.",
+      "favourite": false,
+      "pinned": false,
+      "archived": false,
+      "deleted": false,
+      "completed": false,
+      "createdAt": "16/5/2026, 8:08:12 am",
+      "id": 4
+    },
+    {
+      "title": "favourite notes",
+      "content": "Fragrance notes are the distinct scent layers that make up a perfume. Understanding your favorites helps you identify perfumes you will love. Scents are categorized into a fragrance pyramid",
+      "favourite": false,
+      "pinned": false,
+      "archived": false,
+      "deleted": false,
+      "completed": false,
+      "createdAt": "16/5/2026, 8:08:53 am",
+      "id": 5
+    },
+    {
+      "title": "profile page",
+      "content": "A profile page description (or bio/summary) is a short introductory statement that establishes your digital identity. Whether used for a social network, professional portfolio, or company website, it highlights your key traits, achievements, and interests to help your audience connect with you",
+      "favourite": false,
+      "pinned": false,
+      "archived": false,
+      "deleted": false,
+      "completed": false,
+      "createdAt": "16/5/2026, 8:09:22 am",
+      "id": 6
+    },
+    {
+      "title": "tasks",
+      "content": "A task description is a detailed, systematic breakdown of a specific piece of work that must be completed. It defines the exact activities, scope, and expected outcomes required. It helps set clear expectations so that goals are achieved efficiently.",
+      "favourite": false,
+      "pinned": false,
+      "archived": false,
+      "deleted": true,
+      "completed": false,
+      "createdAt": "16/5/2026, 8:09:47 am",
+      "id": 7
+    },
+    {
+      "title": "elements",
+      "content": "In React, elements are the smallest building blocks of an application. They describe what you want to see on the screen and are essentially plain JavaScript objects that represent a virtual version of the DOM.",
+      "favourite": false,
+      "pinned": false,
+      "archived": false,
+      "deleted": false,
+      "completed": false,
+      "createdAt": "16/5/2026, 11:27:48 am",
+      "id": 8
+    }
+  ]
+}
